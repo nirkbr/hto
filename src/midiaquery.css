@@ -1,0 +1,126 @@
+@media (max-width: 768px) {
+
+    .menu {
+        position: absolute;
+        top: 100%;
+        left: -150%;
+
+        display: flex;
+        flex-direction: column;
+        padding-bottom: 12px;
+        
+
+        width: 100%;
+        height: auto;
+        background-color: var(--cor--menu);
+
+        transition: left 0.7s;
+        z-index:1001;
+    }
+
+    .menu.active {
+        left: -90px;
+    }
+
+    .hamburger {
+        display: block;
+        position: absolute;
+        top: 60px;
+        right: 20px;
+
+        z-index:  9999;
+    }
+
+    .cabecalho {
+        position: relative;
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+     .carrosel {
+        width: 80%;
+    }
+}
+
+
+
+
+
+@media screen and (max-width: 600px) {
+
+    .rodape {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+
+        width: 100%;
+        min-height: auto;
+        height: auto;
+
+        margin: 20px 0;
+        padding: 30px 15px;
+
+        gap: 20px;
+        box-sizing: border-box;
+    }
+
+    .containerlogo {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        width: 100%;
+    }
+
+    .containerlogo img {
+        width: 90px;
+        height: auto;
+    }
+
+    .containerfooter {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+
+        width: 100%;
+        height: auto;
+
+        margin: 0;
+        gap: 8px;
+        margin-bottom: 90px;
+    }
+
+    .containerfooter h1 {
+        font-size: 28px;
+        margin: 0 0 5px;
+    }
+
+    .containerfooter p {
+        margin: 0;
+        font-size: 16px;
+    }
+
+    .containerfooter a {
+        text-decoration: none;
+        color: var(--cor--letra--menu);
+    }
+
+    #copyright {
+        position: static;
+
+        width: 100%;
+        text-align: center;
+
+        margin-top: 30px;
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    #copyright p {
+        margin: 0;
+    }
+}
+

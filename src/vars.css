@@ -1,0 +1,7 @@
+:root {
+    --cor-de-fundo:  rgba(184, 184, 184, 0.5); /* Altere o valor hexadecimal para a cor desejada */
+    --cor--menu: rgba(16, 35, 66, 1); /* Altere o valor hexadecimal para a cor desejada */
+    --cor--menu--link: rgb(5, 116, 11); /* Altere o valor hexadecimal para a cor desejada */
+    --cor--bar-menu: rgb(7, 7, 7); /* Altere o valor hexadecimal para a cor desejada */
+    --cor--letra--menu: rgb(223, 221, 221); /* Altere o valor hexadecimal para a cor desejada */
+}

@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: var(--cor-de-fundo); /* Altera a cor de fundo (caso o "marfim" seja a cor) */
+    position: relative;
+    top: 0;
+
+    gap: 20vh;
+}
+
+.cabecalho {
+    width: 100%;
+    height: 20vh;
+    background-color: var(--cor--menu);
+    gap: 3px;
+
+    display: flex;
+    align-items: center;
+}
+
+.menu{
+    display: flex;
+    justify-content: space-Between;
+    align-items: center;
+    
+    gap: 30px;
+    width: 50%;
+    height: 100%;
+
+    margin-left: 90px;
+    color: var(--cor--letra--menu);
+}
+
+.menu a {
+    text-decoration: none;
+    color: var(--cor--letra--menu);
+}
+
+.cabecalho img {
+    width: 90px;
+    height: auto;
+    margin-left: 32px;
+    background-color: transparent
+}
+
+.hamburger {
+    display: none;
+    cursor: pointer;
+}
+
+.bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    -webkit-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out; 
+    background-color: var(--cor--bar-menu);
+}
+
+.bar:hover {
+    background-color: var(--cor--menu--link);
+}
+
+.carrosel {
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    width: 50%;
+    height: 50%;
+}
+
+.container {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    transform: translateX(0);
+}
+
+.container img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+#quartos {
+    object-fit: cover;
+    height: 50%;
+    width: 50%;
+}
+
+.rodape{
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+    gap: 5vh;
+
+    min-height: 250px;
+    width: 100%;
+    padding: 30px 50px;
+
+    background-color: var(--cor--menu);
+    border-radius: 30px;
+    box-sizing: border-box;
+
+    position: relative;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.containerfooter{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    
+
+    gap: 10px;
+    width: 40%;
+    height: 60%;
+
+    color: var(--cor--letra--menu);
+    margin: 0 30px;    
+}
+
+
+#ibirapuera{
+    width: 90px;
+    margin-left: 32px;
+}
+
+.containerfooter a {
+    text-decoration: none;
+    color: var(--cor--letra--menu);
+}
+
+
+#copyryte{
+    position: absolute;
+    bottom: 15px;
+    left: 0;
+
+    width: 100%;
+    text-align: center;
+
+    color: var(--cor--letra--menu);
+}
+
